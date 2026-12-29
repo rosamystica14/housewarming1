@@ -44,3 +44,7 @@ section.panel,.panel.left,.panel.right{justify-content:center;padding:64px 14px 
 .mdp a{color:#FFFDF8;text-decoration:none}
 .mdp a:hover{text-decoration:underline;text-decoration-color:#C8A45D}
 .mdp-copy{font-size:13px;opacity:.75;margin:0}
+/* cover the gap under the room background on phones */
+.rooms{height:100vh;height:100lvh}
+.panels{margin-top:-100vh;margin-top:-100lvh}
+.tour{background:#1b110c}
