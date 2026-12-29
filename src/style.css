@@ -1,0 +1,46 @@
+*{box-sizing:border-box;margin:0}body{background:#F8F3E9 url(../public/assets/21_ivory_paper_texture.webp);color:#382A21;font:16px/1.7 Manrope,sans-serif;overflow-x:hidden}
+h1,h2{font-family:'Cormorant Garamond',serif;font-weight:600;line-height:1.1;color:#651F32}h1{font-size:clamp(3.5rem,11vw,8rem);color:#FFFDF8}h2{font-size:clamp(2.2rem,5vw,4rem);margin-bottom:1rem}
+section{padding:12vh 6vw;text-align:center}img{max-width:100%}
+.btn,nav button,.skip{font:600 15px Manrope,sans-serif;background:#651F32;color:#FFFDF8;border:1px solid #C8A45D;padding:.8em 1.4em;margin:.35em;cursor:pointer}
+nav{position:fixed;top:0;right:0;z-index:5;display:flex;gap:1rem;padding:.6rem 1rem;background:#F8F3E9ee}nav a{color:#382A21;text-decoration:none}nav a:hover{text-decoration:underline #C8A45D 2px}
+.progress{position:fixed;top:0;left:0;height:3px;width:100%;background:#C8A45D;z-index:9;transform-origin:left;animation:grow linear;animation-timeline:scroll()}@keyframes grow{from{transform:scaleX(0)}}
+.loader{height:100svh;display:grid;place-content:center;justify-items:center;gap:1rem;background:#1b110c;color:#C8A45D}progress{accent-color:#C8A45D}
+.hero{position:relative;height:100svh;overflow:hidden;background:#100905}.shot,.stage{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.stage{z-index:3;background:#100905}
+.spark{position:absolute;left:50%;top:50%;width:8px;height:8px;border-radius:50%;background:#ffd98a;box-shadow:0 0 40px 18px #c8a45d99}
+.title{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;padding:0 1rem 8vh;color:#FFFDF8;text-align:center;background:linear-gradient(transparent 35%,#160c07e6)}.skip{position:absolute;bottom:1rem;right:1rem}
+.split{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:5vw;align-items:center}
+.frame{position:relative;max-width:460px;margin:auto}.frame img{display:block}.face{position:absolute;left:27%;top:19%;width:46%;height:55%;object-fit:cover}
+.pooja{transition:background .8s}.pooja.lit{background:#f7d99b99}.mandala{width:180px;animation:spin 60s linear infinite}@keyframes spin{to{rotate:360deg}}
+.diya{position:relative;display:block;width:min(320px,80vw);margin:auto;border:0;background:none;cursor:pointer}.flame{position:absolute;left:50%;top:14%;width:22px;height:36px;translate:-50% 0;border-radius:50% 50% 45% 45%;background:radial-gradient(#fff,#ffc33c 45%,#e8620c00);opacity:0;transition:opacity 1s}.lit .flame{opacity:1;box-shadow:0 0 90px 45px #ffbd4a88;animation:flick .4s infinite alternate}@keyframes flick{to{scale:.9 1.15}}
+.row{display:flex;flex-wrap:wrap;justify-content:center;gap:1rem}.row img{height:300px;object-fit:cover}
+.card{max-width:640px;margin:auto;background:#FFFDF8;border:1px solid #A98443;outline:1px solid #C8A45D;outline-offset:8px;padding:2.5rem 1.5rem}.date{font:600 2rem 'Cormorant Garamond',serif}dl{margin:1.5rem 0}dt{font-weight:600;color:#A98443}
+.gallery{background:#382A21;min-height:100svh;padding-inline:0}.gallery h2{color:#E8DDCC}.track{display:flex;gap:6vw;padding:3rem 6vw;overflow-x:auto;width:100%;perspective:900px}
+.photo{flex:0 0 min(340px,75vw);border:0;background:none;color:#FFFDF8;cursor:pointer;transition:scale .4s}.photo:nth-child(even){translate:0 30px}.photo:hover{scale:1.05}.photo img{width:100%;height:55svh;object-fit:cover;box-shadow:0 30px 50px #0008}
+.box{position:fixed;inset:0;z-index:10;background:#100905f5;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff}.box img{max-width:92vw;max-height:72svh;touch-action:pan-y}
+footer{position:relative;overflow:hidden;min-height:100svh;padding:14vh 1rem;text-align:center;color:#FFFDF8;background:linear-gradient(#160c07bb,#160c0744),url(../public/assets/18_final_house_evening.webp) center/cover}footer h2{color:#FFFDF8}
+.shower img{position:absolute;top:-80px;width:70px;animation:fall 4s ease-in forwards;pointer-events:none}@keyframes fall{to{top:110%;rotate:220deg}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.rooms{position:sticky;top:0;height:100svh;overflow:hidden;perspective:1100px;background:#1b110c}
+.room{position:absolute;inset:0;overflow:hidden;backface-visibility:hidden}.room img{width:100%;height:100%;object-fit:cover}
+.panels{position:relative;margin-top:-100svh}
+section.panel{min-height:200svh;display:flex;align-items:center;padding:12vh 5vw}.panel.left{justify-content:flex-start}.panel.right{justify-content:flex-end}
+.panel .card{margin:0;width:min(520px,100%);background:#FFFDF8e8;box-shadow:0 30px 60px #0007}.panel h2{font-size:clamp(2rem,3.6vw,3rem)}
+.panel .diya{width:200px}.panel .row img{height:150px}.panel .frame{width:220px}
+.petals{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:8}
+.voice{position:fixed;left:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:9;font:600 14px Manrope,sans-serif;background:#FFFDF8;color:#651F32;border:2px solid #C8A45D;border-radius:30px;padding:.7em 1.1em;cursor:pointer;box-shadow:0 6px 20px #0006}
+.mono{display:grid;place-content:center;text-align:center;font:600 1.5rem/1.3 'Cormorant Garamond',serif;color:#651F32}
+@media(max-width:700px){
+nav{left:0;justify-content:space-around;gap:.25rem;font-size:14px;padding:.6rem .4rem}
+h1{font-size:clamp(2.6rem,15vw,4.5rem)}.title{padding-bottom:14vh}
+section.panel,.panel.left,.panel.right{justify-content:center;padding:64px 14px 80px;min-height:180svh}
+.panel .card{padding:1.5rem 1rem;background:#FFFDF8e0;overflow-wrap:anywhere}.panel h2{font-size:1.8rem}
+.panel .btn{display:block;width:100%;margin:.5rem 0}.panel .row img{height:120px}.panel .diya{width:160px}.date{font-size:1.5rem}
+}
+.tour{overflow-x:clip}@media(max-width:700px){.voice span{display:none}.voice{width:48px;height:48px;padding:0}}
+.mdp{background:#1b110c;color:#E8DDCC;text-align:center;border-top:2px solid #C8A45D;padding:48px 20px calc(90px + env(safe-area-inset-bottom));overflow-wrap:anywhere}
+.mdp p{margin-bottom:16px}
+.mdp-brand{font:600 2.2rem 'Cormorant Garamond',serif;color:#C8A45D}
+.mdp-links{display:flex;flex-wrap:wrap;justify-content:center;gap:12px 24px;margin-bottom:20px}
+.mdp a{color:#FFFDF8;text-decoration:none}
+.mdp a:hover{text-decoration:underline;text-decoration-color:#C8A45D}
+.mdp-copy{font-size:13px;opacity:.75;margin:0}
